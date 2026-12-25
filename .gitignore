@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+guide/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
